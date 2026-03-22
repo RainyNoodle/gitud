@@ -13,7 +13,7 @@ CLI tool to check Go module info and outdated dependencies
 
 ## Installation
 ```bash
-  go install github.com/RainyNoodle/gitud@latest
+  go install github.com/RainyNoodle/gitud/cmd/gitud@latest
 ```
 
 ## Usage
