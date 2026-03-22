@@ -6,14 +6,15 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"gitud/internal/flagparser"
-	"gitud/internal/getrepo"
 	"os"
 	"os/exec"
 	"os/signal"
 	"path/filepath"
 	"strings"
 	"syscall"
+
+	"github.com/RainyNoodle/gitud/internal/flagparser"
+	"github.com/RainyNoodle/gitud/internal/getrepo"
 
 	"golang.org/x/mod/modfile"
 

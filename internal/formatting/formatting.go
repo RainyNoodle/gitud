@@ -3,9 +3,10 @@ package formatting
 import (
 	"encoding/json"
 	"fmt"
-	"gitud/internal/gitud"
 	"os"
 	"text/tabwriter"
+
+	"github.com/RainyNoodle/gitud/internal/gitud"
 )
 
 type JSONOutput struct {

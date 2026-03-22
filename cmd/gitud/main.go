@@ -2,12 +2,13 @@ package main
 
 import (
 	"fmt"
-	"gitud/internal/flagparser"
-	"gitud/internal/formatting"
-	"gitud/internal/gitud"
 	"os"
 	"os/exec"
 	"runtime"
+
+	"github.com/RainyNoodle/gitud/internal/flagparser"
+	"github.com/RainyNoodle/gitud/internal/formatting"
+	"github.com/RainyNoodle/gitud/internal/gitud"
 )
 
 func main() {
