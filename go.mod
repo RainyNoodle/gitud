@@ -1,4 +1,4 @@
-module gitud
+module github.com/RainyNoodle/gitud
 
 go 1.25.0
 
